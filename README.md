@@ -24,3 +24,7 @@
     - Implement Auto Scaling with target tracking and step scaling policies
     - Secure applications with WAF, Security Groups, and private subnets
     - Use Systems Manager Session Manager as a bastion-free access alternative
+
+# Cloud Architecture
+
+![Architecture Diagram](./documentation/Cloud%20Architecture.png)
