@@ -19,6 +19,9 @@ resource "aws_instance" "publicEC2" {
   vpc_security_group_ids      = [aws_security_group.publicInstance.id]
   associate_public_ip_address = true
 
+  user_data                   = file("${path.module}/wordpress_userdata.sh")
+  user_data_replace_on_change = true
+
   tags = {
     Name = "publicEC2"
   }
