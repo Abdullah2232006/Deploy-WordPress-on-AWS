@@ -6,3 +6,4 @@
 **/tfplan
 **/*.tfvars
 !example.tfvars
+/tasks.md
